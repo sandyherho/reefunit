@@ -1,5 +1,6 @@
-# Supplementary Materials: **A reduced-order model of coral transplant unit stability under waves and currents**
+# Supplementary Materials: **Wave-driven sliding, ratcheting, and overturning of coral transplant units: an idealized nonsmooth contact model**
 
+[![Paper DOI](https://img.shields.io/badge/Front.%20Ocean%20Sustain.-10.3389%2Ffocsu.2026.2024393-E2A03F?style=flat-square)](https://doi.org/10.3389/focsu.2026.2024393)
 [![DOI](https://zenodo.org/badge/1406054629.svg)](https://doi.org/10.5281/zenodo.23167396)
 [![License: MIT](https://img.shields.io/badge/License-MIT-A31F34?style=flat-square)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org)
@@ -11,19 +12,63 @@
 [![pytest](https://img.shields.io/badge/pytest-15%20passing-0A9EDC?style=flat-square&logo=pytest&logoColor=white)](tests)
 [![Lint](https://img.shields.io/badge/pycodestyle%20%7C%20pydocstyle-clean-1E7B7B?style=flat-square)](https://peps.python.org/pep-0008/)
 
-**Authors:** Sandy H. S. Herho, Iwan P. Anwar, Faruq Khadami, Karina A. Sujatmiko, Alfita P. Handayani, and  Dasapta E. Irawan, 
+This repository contains the code, data, figures, animations, and reports
+for the article
 
-Idealized model of the mechanical failure of coral transplant units under
-waves, currents and internal solitary waves, written from scratch in
-Python with no calibration and no external data.
+> Herho, S. H. S., Pramesti Anwar, I., Khadami, F., Sujatmiko, K. A.,
+> Handayani, A. P., and Irawan, D. E. (2026). Wave-driven sliding,
+> ratcheting, and overturning of coral transplant units: an idealized
+> nonsmooth contact model. *Frontiers in Ocean Sustainability*, 4, 2024393.
+> https://doi.org/10.3389/focsu.2026.2024393
 
-A transplant unit is treated as a planar rigid body resting on a rigid
-bed, loaded by near-bed wave kinematics through a Morison description and
-held by two unilateral frictional contacts.  The model answers a narrow
-question that restoration teams face: will this unit stay where it was
-placed, as deployed and after the coral on it has grown.  It says nothing
-about coral survival, which depends on water quality, sedimentation,
-bleaching, attachment technique and maintenance.
+## Authors
+
+**Sandy Hardian Susanto Herho**<sup>1,2,3,4,\*</sup>,
+**Iwan Pramesti Anwar**<sup>4,5</sup>,
+**Faruq Khadami**<sup>4,5</sup>,
+**Karina Aprilia Sujatmiko**<sup>5</sup>,
+**Alfita Puspa Handayani**<sup>2,6</sup>, and
+**Dasapta Erwin Irawan**<sup>1</sup>
+
+<sup>1</sup> Applied Geology Research Group, Bandung Institute of Technology, Bandung, West Java, Indonesia<br>
+<sup>2</sup> Center for Agrarian Studies, Bandung Institute of Technology, Bandung, West Java, Indonesia<br>
+<sup>3</sup> Department of Earth and Planetary Sciences, University of California, Riverside, Riverside, CA, United States<br>
+<sup>4</sup> Indonesian Subaquatic Sport Association (POSSI), North Jakarta, DKI Jakarta, Indonesia<br>
+<sup>5</sup> Applied and Environmental Oceanography Research Group, Bandung Institute of Technology, Bandung, West Java, Indonesia<br>
+<sup>6</sup> Spatial Systems and Cadaster Research Group, Bandung Institute of Technology, Bandung, West Java, Indonesia
+
+<sup>\*</sup> Correspondence: sh001@ucr.edu
+
+## Abstract
+
+Coral transplantation attaches fragments to a structure placed on the
+seabed, and that structure must stay put long enough for the fragments to
+fuse to it. We examine that requirement with an idealized model in which a
+transplant unit is a planar rigid body on a rigid bed under two unilateral
+frictional contacts, loaded through a Morison description of near-bed wave
+kinematics and integrated by a nonsmooth contact time-stepping scheme. No
+measurement enters the model and no coefficient is calibrated. Three
+closed-form results follow from the balance of forces at rest. In the
+drag-dominated limit, whether a unit slides or tips is decided by comparing
+the base half-width divided by the height at which the flow pushes hardest
+against the friction coefficient of the bed; lift cancels from that
+comparison, and no material or wave property enters. Material affects the
+thresholds only through the submerged weight, so changing it rescales every
+threshold by one factor and reorders nothing. A wave riding on a current
+drives a net drift per cycle rising as the square of the overshoot above
+threshold. Five reference structures carrying growing colonies are compared
+at four idealized Indonesian site classes. Every unit loses margin as its
+corals grow, so success in the biological sense erodes the margin that
+permitted it, and an internal solitary wave (ISW) at transplant depth
+triggers a sliding step rather than an overturning. Across samples varying
+every uncalibrated coefficient together, the ranking of the structures
+proves far firmer than the thresholds. The solver is verified against
+closed-form impact, sliding, and rocking results, and the predictions are
+compared qualitatively with what published restoration reviews report about
+the movement and loss of structures.
+
+**Keywords:** coral restoration, internal solitary waves, nonsmooth contact
+dynamics, rocking block, transplant unit stability
 
 <p align="center">
   <img src="outputs/animations/anim01_wavefield.gif" width="100%"
@@ -154,3 +199,53 @@ without rerunning anything.  These are stated in full in
 `outputs/reports/open_items.txt`.  Nothing here has been validated against
 field or laboratory data, so the results are relative and structural
 rather than predictive.
+
+## Citation
+
+If you use this code or its results, please cite the article:
+
+```bibtex
+@article{herho2026coral,
+  author  = {Herho, Sandy Hardian Susanto and Pramesti Anwar, Iwan and
+             Khadami, Faruq and Sujatmiko, Karina Aprilia and
+             Handayani, Alfita Puspa and Irawan, Dasapta Erwin},
+  title   = {{Wave-driven sliding, ratcheting, and overturning of coral
+             transplant units: an idealized nonsmooth contact model}},
+  journal = {Frontiers in Ocean Sustainability},
+  volume  = {4},
+  pages   = {2024393},
+  year    = {2026},
+  note    = {\url{https://doi.org/10.3389/focsu.2026.2024393}}
+}
+```
+
+and, for the archived code and data:
+
+```bibtex
+@misc{herho2026coralcode,
+  author       = {Herho, Sandy Hardian Susanto and Pramesti Anwar, Iwan and
+                  Khadami, Faruq and Sujatmiko, Karina Aprilia and
+                  Handayani, Alfita Puspa and Irawan, Dasapta Erwin},
+  title        = {{Supplementary Materials: Wave-driven sliding, ratcheting,
+                  and overturning of coral transplant units: an idealized
+                  nonsmooth contact model}},
+  year         = {2026},
+  publisher    = {Zenodo},
+  note         = {\url{https://doi.org/10.5281/zenodo.23167396}}
+}
+```
+
+## Funding
+
+This study was supported by the Faculty of Earth Sciences and Technology
+(FITB), Bandung Institute of Technology (ITB), through the PPMI Research
+Program 2026 under Project ID FITB.PPMI-1-19-2026, and by the ITB 3P
+Research Program (Talenta Unggul Scheme), Directorate of Research and
+Innovation (DRI) ITB, under Project ID DRI.PN-6-64-2026.
+
+## License
+
+The code is released under the [MIT License](LICENSE). The article is
+open access under the
+[Creative Commons Attribution License (CC BY)](https://creativecommons.org/licenses/by/4.0/),
+© 2026 Herho, Pramesti Anwar, Khadami, Sujatmiko, Handayani and Irawan.
