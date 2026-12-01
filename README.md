@@ -243,6 +243,18 @@ Program 2026 under Project ID FITB.PPMI-1-19-2026, and by the ITB 3P
 Research Program (Talenta Unggul Scheme), Directorate of Research and
 Innovation (DRI) ITB, under Project ID DRI.PN-6-64-2026.
 
+## Acknowledgments
+
+We thank Andini Alifah (SSI PRO 124122, Mazu Divers), Jemi Godjali
+(INA.F00.B3.0091, POSSI Board of Instructors), Mat Ningrum
+(INA.F00.B1.0375, Instrument Dive Adventure), Saep Saepudin
+(INA.F00.B1.0396, Indonesian Navy), and Subagiyo (INA.F00.B1.0412,
+Indonesian Navy) for their instruction in practical scuba diving. The time
+spent underwater under their guidance, among reefs and the structures
+placed to restore them, shaped the questions that this study sets out to
+answer. We also thank the two reviewers, whose comments improved the
+clarity and the scope of the manuscript.
+
 ## License
 
 The code is released under the [MIT License](LICENSE). The article is
